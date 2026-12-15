@@ -1,6 +1,6 @@
 // Scenes 5-6: Coral Reef and Snowy Village.
 
-import { circle, ring, box, roundBox, tri, line, ellipse, skyGradient, cloud, pineTree, star, text } from './paint-kit.js';
+import { circle, ring, box, roundBox, tri, line, ellipse, skyGradient, cloud, pineTree, star } from './paint-kit.js';
 
 export function paintReef(ctx, diff) {
   skyGradient(ctx, 640, 480, '#0e7fc4', '#63d2f2');
@@ -197,5 +197,6 @@ export function paintSnowy(ctx, diff) {
   // falling snow
   const flakes = [[40, 120], [120, 160], [220, 110], [300, 150], [430, 120], [510, 170], [600, 140], [70, 220], [470, 220], [330, 60]];
   flakes.forEach(([x, y]) => circle(ctx, x, y, 4.4, '#ffffff'));
-  text(ctx, '', 0, 0, 10, '#ffffff');
+  // warm lamplight spilling from the cottage door
+  ellipse(ctx, 154, 428, 52, 10, 'rgba(255,214,120,0.55)');
 }
