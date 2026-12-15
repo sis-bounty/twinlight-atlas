@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twinlight Atlas — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud">
+  <div id="title-block">
+    <h1>🔍 TWINLIGHT ATLAS</h1>
+    <div id="subtitle">SPOT THE DIFFERENCE · 6 SCENES · 42 DIFFERENCES</div>
+  </div>
+  <div id="counter-block">
+    <div id="counter">7</div>
+    <div id="counter-label">differences left</div>
+    <div id="pips"></div>
+  </div>
+  <div id="stats-block">
+    <div class="stat"><span class="stat-label">⏱ TIME</span><span id="timer">3:00</span></div>
+    <div class="stat"><span class="stat-label">⭐ SCORE</span><span id="score">0</span></div>
+    <div class="stat"><span class="stat-label">HINTS</span><span id="hints">💡💡💡</span></div>
+  </div>
+</header>
+
+<div id="scene-bar">
+  <div>
+    <span id="scene-name">1/6 · Sunny Harbor</span>
+    <span id="scene-tag">Boats, a lighthouse and one very smug sun</span>
+  </div>
+  <div id="scene-dots"></div>
+</div>
+
+<main id="panels">
+  <figure class="panel-wrap">
+    <canvas id="panel-left" width="640" height="480"></canvas>
+    <figcaption>ORIGINAL</figcaption>
+  </figure>
+  <figure class="panel-wrap">
+    <canvas id="panel-right" width="640" height="480"></canvas>
+    <figcaption>TWIN — 7 THINGS CHANGED</figcaption>
+  </figure>
+  <div id="overlay" class="hidden">
+    <div id="overlay-card">
+      <div id="overlay-title">SCENE COMPLETE!</div>
+      <div id="overlay-body"></div>
+      <div id="overlay-buttons">
+        <button id="overlay-next">Next scene ▶</button>
+        <button id="overlay-replay">Replay ↻</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer id="controls">
+  <button id="btn-hint">💡 Hint (H)</button>
+  <button id="btn-restart">↻ Restart (R)</button>
+  <button id="btn-next">Next scene ▶ (N)</button>
+  <button id="btn-sound">🔊 Sound on</button>
+  <div id="message">Click a difference on either picture!</div>
+  <div id="keys">Mouse: click either picture · Keys: ←↑↓→ move ring, A/D switch picture, Enter mark, 1–6 scene, H hint</div>
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
