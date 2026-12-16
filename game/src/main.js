@@ -1,4 +1,4 @@
-// Twinlight Atlas — a spot-the-difference hunt across six bright scenes.
+// Twinlight Atlas — a spot-the-difference hunt across eight bright scenes.
 // Click a difference on either panel (or move the reticle with the arrow keys
 // and press Enter). Find all seven before the clock runs out.
 
@@ -411,7 +411,7 @@ window.addEventListener('keydown', (ev) => {
   else if (k === 'h') useHint();
   else if (k === 'r') startScene(state.sceneIndex);
   else if (k === 'n') startScene((state.sceneIndex + 1) % SCENES.length);
-  else if (k >= '1' && k <= '6') startScene(Number(k) - 1);
+  else if (k >= '1' && k <= '8') startScene(Number(k) - 1);
   else if (k === 'm') $('btn-sound').click();
 });
 
@@ -447,6 +447,10 @@ function stageShot() {
     stage(3, ['moon', 'tent', 'cabin', 'popcorn'], { score: 575, time: 104, hints: 3, message: '✔ The popcorn cart changed stripes  (+175)' });
   } else if (shot === 'reef') {
     stage(4, ['turtle', 'chest', 'fish'], { score: 425, time: 187, reticle: { panel: 1, x: 452, y: 440 }, message: '✔ The treasure chest opened  (+150)' });
+  } else if (shot === 'market') {
+    stage(6, ['awning', 'apples', 'pumpkins'], { score: 425, time: 173, message: '✔ A pumpkin was sold  (+150)' });
+  } else if (shot === 'rocket') {
+    stage(7, ['planet', 'rocket', 'cake'], { score: 425, time: 199, message: '✔ A candle was blown out  (+150)' });
   }
 }
 

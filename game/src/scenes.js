@@ -5,6 +5,7 @@
 import { paintHarbor, paintGarden } from './scenes-a.js';
 import { paintBakery, paintFestival } from './scenes-b.js';
 import { paintReef, paintSnowy } from './scenes-c.js';
+import { paintMarket, paintRocket } from './scenes-d.js';
 
 export const SCENE_W = 640;
 export const SCENE_H = 480;
@@ -104,6 +105,38 @@ export const SCENES = [
       { id: 'treestar', x: 372, y: 196, r: 42, label: 'The tree star is gone' },
       { id: 'scarf', x: 562, y: 308, r: 50, label: 'The snowman swapped scarves' },
       { id: 'sled', x: 148, y: 444, r: 58, label: 'The sled changed colour' },
+    ],
+  },
+  {
+    id: 'market',
+    name: 'Autumn Market',
+    tagline: 'Apple crates, pumpkins and a market cat',
+    seconds: 220,
+    paint: paintMarket,
+    diffs: [
+      { id: 'sign', x: 160, y: 170, r: 52, label: 'The sign says something else' },
+      { id: 'awning', x: 160, y: 216, r: 58, label: 'The awning was repainted' },
+      { id: 'apples', x: 120, y: 278, r: 46, label: 'The apples turned golden' },
+      { id: 'bunting', x: 320, y: 150, r: 42, label: 'One bunting flag faded' },
+      { id: 'lamp', x: 320, y: 229, r: 40, label: 'The lamp went out' },
+      { id: 'pumpkins', x: 528, y: 294, r: 44, label: 'A pumpkin was sold' },
+      { id: 'balloon', x: 599, y: 172, r: 42, label: 'A balloon floated away' },
+    ],
+  },
+  {
+    id: 'rocket',
+    name: 'Rocket Picnic',
+    tagline: 'A birthday cake, an astronaut and one small alien',
+    seconds: 240,
+    paint: paintRocket,
+    diffs: [
+      { id: 'planet', x: 112, y: 104, r: 60, label: 'The planet changed colour' },
+      { id: 'bigstar', x: 338, y: 58, r: 36, label: 'The big star winked out' },
+      { id: 'comet', x: 540, y: 70, r: 52, label: 'The comet streaked away' },
+      { id: 'rocket', x: 196, y: 300, r: 62, label: 'The rocket was repainted' },
+      { id: 'flag', x: 488, y: 266, r: 44, label: 'The flag changed colour' },
+      { id: 'cake', x: 542, y: 340, r: 48, label: 'A candle was blown out' },
+      { id: 'crater', x: 556, y: 444, r: 48, label: 'A crater filled in' },
     ],
   },
 ];
